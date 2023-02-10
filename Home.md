@@ -1,5 +1,5 @@
 ## Project Wiki-example
-### Integrantes
+### Members
 
 | Name                |Email                            |
 |---------------------|---------------------------------|
