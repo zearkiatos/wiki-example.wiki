@@ -6,7 +6,7 @@
 #### Users Stories
 * Juan Pablo's users stories
 * Ricardo's users stories
-* Users stories list
+* [Users stories list](Users-stories-list)
 ----------
 #### Design
 * Design UML Solution
