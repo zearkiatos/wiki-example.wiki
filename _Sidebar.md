@@ -1,5 +1,5 @@
 #### Conceptual Model
-* Juan Pablo's conceptual model
+* [Juan Pablo's conceptual model](Juan-Pablo's-conceptual-model)
 * Ricardo's conceptual model
 * Unified conceptual model
 ----------
